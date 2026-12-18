@@ -1,0 +1,2 @@
+8b0a046e58ec35652ef41308071bf337be933bd68f2e24552fa2c9be11eb42a2  OurDesk.exe
+26353315690b6be4491dd1f6b148db74711e52138bed5d1fdf64b9a2b2f68fbb  OurDesk-V10.0-Corresponding-Source.zip
